@@ -1,5 +1,5 @@
 
-<h2 align="left">I'm Hanan Wandji<br><br>- 🔭 I’m studying computer Science in Master with focus on Software Development and Visual Computing. I'm 
+<h2 align="left">I'm Hanan Wandji<br><br>- 🔭 I’m a Master graduate in computer Science  with focus on Software Development and Generative AI. I'm 
   a huge fan of new technologies, programming, data science, machine learning and always trying to push my limit in other to bring the field forward 😊
 <br>- Portfolio: https://wdhanan.github.io/KnowHanan </h2>
 
